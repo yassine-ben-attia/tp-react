@@ -1,14 +1,15 @@
-function Navbar()
-{
-    return (
-        <nav>
-            <ul>
-                <li>Accueil</li>
-                <li>contact</li>
-                <li>etudiant</li>
-            </ul>
-        </nav>
+import { Link } from "react-router-dom";
 
-    );
+function Navbar() {
+  return (
+    <nav>
+      <ul>
+        <li><Link to="/">Accueil</Link></li>
+        <li><Link to="/etudiants">Étudiants</Link></li>
+        <li><Link to="/contact">Contact</Link></li>
+      </ul>
+    </nav>
+  );
 }
-export default Navbar;//ajoute acceil, contact, etudiant
+
+export default Navbar;

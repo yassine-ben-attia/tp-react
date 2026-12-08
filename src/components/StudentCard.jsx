@@ -1,4 +1,5 @@
 import {useState } from "react";
+import { Link } from "react-router-dom";
 function StudentCard(props) {// ou on peut reecrire tout les props dans des accolades 
 
   const [coordonneesVisibles , setcoordonneesVisibles] = useState(false);
@@ -39,6 +40,9 @@ function StudentCard(props) {// ou on peut reecrire tout les props dans des acco
       </button>
      <button onClick={() =>props.onSupprimer(props.email)}>supprimer</button>
      <button onClick={() =>props.onModifier(props/*props.email*/)}>Modifier</button>
+     <Link to={`/etudiants/${props.id}`}>
+  <button>Voir détails</button>
+</Link>
       </div>//Pourquoi () => .... ? C'est une fonction fléchée anonyme. Elle sert de "barrière" : elle dit à React "N'exécute pas la fonction tout de suite, attends s'il te plaît que l'utilisateur clique sur le bouton, et ensuite déclenche props.onSupprimer avec l'email de cet étudiant".
   );
       

@@ -1,0 +1,40 @@
+import monImage from "../assets/monimage.jpeg";
+
+export const initialEtudiants = [
+  {
+    id: 1,
+    prenom: "Yassine",
+    nom: "Ben Attia",
+    email: "yassinebenattia1@gmail.com",
+    telephone: "20 123 456",
+    filiere: "Genie logicielle",
+    anneeEtude: "2ème année",
+    groupe: "Groupe C",
+    ville: "Mahdia",
+    image: monImage,
+  },
+  {
+    id: 2,
+    prenom: "Sarra",
+    nom: "Trabelsi",
+    email: "sarra.trabelsi@gmail.com",
+    telephone: "22 345 678",
+    filiere: "Systemes d information",
+    anneeEtude: "2ème année",
+    groupe: "Groupe A",
+    ville: "Sousse",
+    image: "/src/assets/img1.png",
+  },
+  {
+    id: 3,
+    prenom: "Salem",
+    nom: "Alaya",
+    email: "salemalaya@gmail.com",
+    telephone: "22 555 678",
+    filiere: "Mathematiques",
+    anneeEtude: "2ème année",
+    groupe: "Groupe D",
+    ville: "Sfax",
+    image: "/src/assets/img1.png",
+  },
+];
