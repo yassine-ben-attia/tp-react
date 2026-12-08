@@ -28,7 +28,7 @@ function StudentCard(props) {// ou on peut reecrire tout les props dans des acco
       <p><strong>Téléphone :</strong> {props.telephone}</p>
       </>
 )}
-      <p><strong>Filière :</strong> {props.filiere}</p>
+      <p><strong>Filiere :</strong> {props.filiere}</p>
       <p><strong>Année d'étude :</strong> {props.anneeEtude}</p>
       <p><strong>Groupe :</strong> {props.groupe}</p>
       <p><strong>Ville :</strong> {props.ville}</p>
@@ -38,7 +38,7 @@ function StudentCard(props) {// ou on peut reecrire tout les props dans des acco
       : "Afficher les coordonnees"}
       </button>
      <button onClick={() =>props.onSupprimer(props.email)}>supprimer</button>
-     <button onClick={() =>props.onModifier(props.email)}>Modifier</button>
+     <button onClick={() =>props.onModifier(props/*props.email*/)}>Modifier</button>
       </div>//Pourquoi () => .... ? C'est une fonction fléchée anonyme. Elle sert de "barrière" : elle dit à React "N'exécute pas la fonction tout de suite, attends s'il te plaît que l'utilisateur clique sur le bouton, et ensuite déclenche props.onSupprimer avec l'email de cet étudiant".
   );
       

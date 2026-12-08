@@ -72,3 +72,119 @@ body {
 .card button:hover {
   background-color: #42a5f5;
 }
+.studentForm {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 450px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.studentForm h2 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.studentForm div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.studentForm label {
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+.studentForm input,
+.studentForm select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+.btn-submit {
+  margin-top: 15px;
+  padding: 10px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.btn-submit:hover {
+  background-color: #0056b3;
+}
+
+.error-msg {
+  color: red;
+  font-size: 13px;
+  margin: 0;
+}
+
+/* 1. Style du Header ("espace etudiant") */
+header, .header {
+  background-color: #1e3a8a; /* Bleu universitaire foncé */
+  color: white;
+  padding: 25px 20px;
+  text-align: center;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+header h1, .header h1 {
+  margin: 0;
+  font-size: 28px;
+  text-transform: capitalize;
+}
+
+/* 2. Style de la Navbar (Accueil, contact, etudiant) */
+nav, .navbar {
+  background-color: #2563eb; /* Bleu un peu plus clair */
+  padding: 12px 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+nav ul, .navbar ul {
+  list-style: none; /* Enlève les puces rondes */
+  display: flex;    /* Met les liens sur une seule ligne horizontale */
+  justify-content: center;
+  gap: 30px;        /* Espace entre les liens */
+  margin: 0;
+  padding: 0;
+}
+
+nav a, nav li, .navbar a, .navbar li {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+nav a:hover, nav li:hover, .navbar a:hover, .navbar li:hover {
+  text-decoration: underline;
+  color: #dbeafe;
+}
+
+/* 3. Style du Footer ("Université - Tous droits réservés") */
+footer, .footer {
+  background-color: #1e293b; /* Gris-bleu foncé */
+  color: #f8fafc;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+  border-radius: 8px;
+  font-size: 14px;
+}

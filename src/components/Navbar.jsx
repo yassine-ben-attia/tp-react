@@ -4,9 +4,11 @@ function Navbar()
         <nav>
             <ul>
                 <li>Accueil</li>
+                <li>contact</li>
+                <li>etudiant</li>
             </ul>
         </nav>
 
     );
 }
-export default Navbar;
+export default Navbar;//ajoute acceil, contact, etudiant
